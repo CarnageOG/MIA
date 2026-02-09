@@ -14,5 +14,5 @@ yesButton.addEventListener('click', hideQuestionAndShowGif);
 noButton.addEventListener('click', () => {
     noButton.style.display = 'none';
     noText.style.display = 'block';
-    noText.textContent = 'ჰო არააა, უი, სხვა ვარიანტი აღარ გქონიააა';
+    noText.textContent = 'ჰო არააა, უი, სხვა ვარიანტი ამასობაში აღარ ყოფილააა';
 });
