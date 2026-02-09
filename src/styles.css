@@ -40,6 +40,7 @@ h1 {
 h2 {
     font-size: 24px;
     font-weight: bold;
+    margin: 20px 0;
     color: #ff4081;
 }
 
@@ -61,11 +62,13 @@ button {
 .yes {
     background-color: #4caf50;
     color: white;
+    font-weight: bold;
 }
 
 .no {
     background-color: #f44336;
     color: white;
+    font-weight: bold;
 }
 
 .no-text {
